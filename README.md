@@ -54,7 +54,7 @@ project/
 Clone the repository:
 
 ```bash
-git clone https://github.com/Fahad9009/RAG_Pipeline.git
+git clone https://github.com/ciphermosaic/RAG_Pipeline.git
 cd RAG_Pipeline
 ```
 
